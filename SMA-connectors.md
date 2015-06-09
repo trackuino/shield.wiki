@@ -6,15 +6,13 @@ To further confuse you, some manufacturers refer to the male SMA as plug, and to
 
 4 images are worth 1000 words:
 
-| ![http://wiki.trackuino.googlecode.com/hg/img/sma-male.jpg](http://wiki.trackuino.googlecode.com/hg/img/sma-male.jpg) | Male SMA or SMA plug: inside thread / center pin |
-|:----------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------|
-| ![http://wiki.trackuino.googlecode.com/hg/img/sma-female-pcb.jpg](http://wiki.trackuino.googlecode.com/hg/img/sma-female-pcb.jpg) | Female SMA or SMA jack: outside thread / center receptacle. This particular photo is of a PCB mount female SMA connector, but there are also cable end connectors, panel mount, etc. |
-| ![http://wiki.trackuino.googlecode.com/hg/img/rpsma-male.jpg](http://wiki.trackuino.googlecode.com/hg/img/rpsma-male.jpg) | Male RP-SMA or SMA plug: inside thread / center receptacle |
-| ![http://wiki.trackuino.googlecode.com/hg/img/rpsma-female.jpg](http://wiki.trackuino.googlecode.com/hg/img/rpsma-female.jpg) | Female RP-SMA or SMA jack: outside thread / center pin |
+| [[img/sma-male.jpg]] | Male SMA or SMA plug: inside thread / center pin |
+| [[img/sma-female-pcb.jpg]] | Female SMA or SMA jack: outside thread / center receptacle. This particular photo is of a PCB mount female SMA connector, but there are also cable end connectors, panel mount, etc. |
+| [[img/rpsma-male.jpg]] | Male RP-SMA or SMA plug: inside thread / center receptacle |
+| [[img/rpsma-female.jpg]] | Female RP-SMA or SMA jack: outside thread / center pin |
 
 The trackuino uses the following connectors:
 
 |  | Connector | Mate with |
-|:-|:----------|:----------|
 | GPS |  SMA female |  SMA male GPS antenna |
 | RF out | SMA female | SMA male VHF antenna |
